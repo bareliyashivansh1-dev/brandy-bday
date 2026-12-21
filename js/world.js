@@ -188,7 +188,7 @@ export function renderHomeSky(container, { onNavigate }) {
   container.innerHTML = `
     <section class="sky-stage" aria-labelledby="hero-heading">
       <div class="home-sticker sticker-legal" aria-hidden="true">finally legal for drinking</div>
-      <div class="home-sticker sticker-21" aria-hidden="true">Happy 21 ✨</div>
+      <div class="home-sticker sticker-21" aria-hidden="true">Happy 20 ✨</div>
       <div class="home-sticker sticker-pics" aria-hidden="true">I didn't click many pictures &amp; no one sent them to me</div>
 
       <div class="hero-center">
