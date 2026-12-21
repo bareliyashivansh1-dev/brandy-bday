@@ -1,0 +1,800 @@
+/* Chapter-Specific Styles */
+
+/* ---------- Chapter 1: Welcome ---------- */
+.welcome-stage {
+  position: relative;
+  text-align: center;
+  padding: 2.5rem 1.25rem 2.75rem;
+  max-width: 720px;
+  margin: 0.5rem auto 0;
+  background: rgba(255, 253, 249, 0.78);
+  border: 1px solid var(--paper-edge);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-paper);
+  overflow: hidden;
+}
+
+.welcome-lily-wrap {
+  width: 128px;
+  height: 128px;
+  margin: 0 auto 0.5rem;
+  animation: lily-bloom 1.25s var(--ease-soft) both;
+}
+
+.welcome-badge {
+  display: inline-block;
+  padding: 0.28rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background: var(--peach-soft);
+  color: var(--peach-deep);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.85rem;
+}
+
+.welcome-title {
+  font-size: var(--text-3xl);
+  color: var(--ink);
+  margin-bottom: 0.85rem;
+}
+
+.welcome-subtitle {
+  max-width: 480px;
+  margin: 0 auto 1.2rem;
+  color: var(--ink-muted);
+  font-size: var(--text-lg);
+}
+
+.welcome-note {
+  font-family: var(--font-note);
+  font-size: 1.4rem;
+  color: var(--lavender-deep);
+  margin-bottom: 1.6rem;
+}
+
+.seal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.82rem 1.65rem;
+  min-height: 52px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--lavender-deep);
+  background: var(--lavender-deep);
+  color: #FFFDF9;
+  font-size: var(--text-base);
+  font-weight: 500;
+  box-shadow: 0 14px 28px -12px rgba(71, 57, 111, 0.55);
+  transition: transform 0.25s var(--ease-soft), box-shadow 0.25s var(--ease-soft);
+}
+
+.seal-btn:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 18px 34px -12px rgba(71, 57, 111, 0.62);
+}
+
+.seal-icon {
+  width: 24px;
+  height: 24px;
+}
+
+/* ---------- Chapter 2: Many Sides of Brandy ---------- */
+.sides-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.side-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  text-align: left;
+  padding: 1.65rem 1.35rem 1.45rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--paper-edge);
+  background: var(--paper);
+  box-shadow: var(--shadow-paper);
+  transition: transform 0.28s var(--ease-soft), border-color 0.25s ease, box-shadow 0.28s var(--ease-soft);
+}
+
+.side-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lift);
+}
+
+.side-card.is-open {
+  border-color: var(--lavender);
+  background: linear-gradient(180deg, var(--paper) 0%, var(--lavender-soft) 100%);
+}
+
+.side-card[data-accent="peach"].is-open {
+  border-color: var(--peach);
+  background: linear-gradient(180deg, var(--paper) 0%, var(--peach-soft) 100%);
+}
+
+.side-card[data-accent="sage"].is-open {
+  border-color: var(--sage);
+  background: linear-gradient(180deg, var(--paper) 0%, var(--sage-soft) 100%);
+}
+
+.side-tag {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  background: var(--lavender-soft);
+  color: var(--lavender-ink);
+  margin-bottom: 0.65rem;
+}
+
+.side-card[data-accent="peach"] .side-tag {
+  background: var(--peach-soft);
+  color: var(--peach-deep);
+}
+
+.side-card[data-accent="sage"] .side-tag {
+  background: var(--sage-soft);
+  color: var(--sage-deep);
+}
+
+.side-title {
+  font-size: 1.7rem;
+  margin-bottom: 0.35rem;
+}
+
+.side-summary {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  margin-bottom: 0.85rem;
+}
+
+.side-toggle-hint {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--lavender-deep);
+  margin-top: auto;
+}
+
+.side-details {
+  margin-top: 0.9rem;
+  padding-top: 0.9rem;
+  border-top: 1px dashed var(--paper-edge);
+  animation: chapter-enter 0.35s var(--ease-soft) both;
+}
+
+.side-details[hidden] {
+  display: none;
+}
+
+.side-bullets {
+  margin: 0 0 0.75rem;
+  padding-left: 1.15rem;
+  font-size: var(--text-sm);
+  color: var(--ink);
+}
+
+.side-bullets li + li {
+  margin-top: 0.35rem;
+}
+
+.side-quote {
+  font-family: var(--font-note);
+  font-size: 1.3rem;
+  color: var(--lavender-ink);
+}
+
+.progress-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 1.25rem auto 0;
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--radius-pill);
+  background: var(--cream-warm);
+  border: 1px solid var(--paper-edge);
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+/* ---------- Chapter 3: Brandy Archives Quiz ---------- */
+.quiz-card {
+  position: relative;
+  max-width: 660px;
+  margin: 0 auto;
+  padding: 2rem 1.4rem;
+}
+
+.quiz-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.45rem;
+  margin-bottom: 1.35rem;
+}
+
+.quiz-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--paper-edge);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.quiz-dot.is-current {
+  background: var(--lavender-deep);
+  transform: scale(1.25);
+}
+
+.quiz-dot.is-done {
+  background: var(--sage);
+}
+
+.quiz-index-label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--peach-deep);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.quiz-question {
+  font-size: var(--text-xl);
+  text-align: center;
+  margin-bottom: 1.35rem;
+}
+
+.quiz-options {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.quiz-option {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.78rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--paper-edge);
+  background: var(--cream);
+  color: var(--ink);
+  text-align: left;
+  font-size: var(--text-sm);
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.18s var(--ease-soft);
+}
+
+.quiz-option:hover:not(:disabled) {
+  border-color: var(--lavender);
+  background: var(--lavender-soft);
+  transform: translateX(3px);
+}
+
+.quiz-option.is-correct {
+  border-color: var(--sage-deep);
+  background: var(--sage-soft);
+  color: var(--sage-deep);
+  font-weight: 600;
+}
+
+.quiz-option.is-gentle-wrong {
+  border-color: var(--peach);
+  background: var(--peach-soft);
+  color: var(--peach-deep);
+}
+
+.quiz-feedback {
+  margin-top: 1.15rem;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--lavender-soft);
+  border: 1px dashed var(--lavender);
+  font-size: var(--text-sm);
+  color: var(--lavender-ink);
+  animation: chapter-enter 0.3s var(--ease-soft) both;
+}
+
+.quiz-actions {
+  margin-top: 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.quiz-result {
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.result-stamp {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  border: 2px dashed var(--lavender-deep);
+  background: var(--lavender-soft);
+  color: var(--lavender-ink);
+  transform: rotate(-6deg);
+}
+
+.result-score {
+  font-family: var(--font-display);
+  font-size: 2.3rem;
+  line-height: 1;
+  font-weight: 700;
+}
+
+/* ---------- Chapter 4: Lily Compliment Garden ---------- */
+.garden-bed {
+  position: relative;
+  padding: 1.75rem 1.1rem 1.5rem;
+  background: linear-gradient(180deg, rgba(255, 253, 249, 0.78) 0%, rgba(232, 240, 234, 0.65) 100%);
+  border: 1px solid rgba(168, 195, 176, 0.55);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-paper);
+}
+
+.garden-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.lily-plot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 1rem 0.65rem;
+  min-height: 148px;
+  border-radius: var(--radius-md);
+  border: 1.5px dashed rgba(168, 195, 176, 0.8);
+  background: rgba(255, 253, 249, 0.68);
+  transition: transform 0.28s var(--ease-soft), border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.28s ease;
+}
+
+.lily-plot:hover {
+  transform: translateY(-4px);
+  border-color: var(--lavender);
+  background: var(--paper);
+  box-shadow: var(--shadow-soft);
+}
+
+.lily-plot.is-bloomed {
+  border-style: solid;
+  border-color: var(--lavender);
+  background: var(--paper);
+}
+
+.lily-plot-svg {
+  width: 78px;
+  height: 78px;
+  transition: transform 0.45s var(--ease-soft);
+}
+
+.lily-plot.is-bloomed .lily-plot-svg {
+  animation: lily-bloom 0.6s var(--ease-soft) both;
+}
+
+.lily-plot-label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+.compliment-card {
+  margin-top: 1.5rem;
+  padding: 1.35rem 1.4rem;
+  border-radius: var(--radius-md);
+  background: var(--paper);
+  border: 1.5px solid var(--lavender);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+  animation: chapter-enter 0.35s var(--ease-soft) both;
+}
+
+.compliment-label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sage-deep);
+  margin-bottom: 0.35rem;
+}
+
+.compliment-text {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--ink);
+}
+
+/* ---------- Chapter 5: Photo & Memory Collection ---------- */
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-chip {
+  min-height: 38px;
+  padding: 0.35rem 0.95rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--paper-edge);
+  background: rgba(255, 253, 249, 0.8);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--ink-muted);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.filter-chip.is-active {
+  background: var(--lavender-deep);
+  border-color: var(--lavender-deep);
+  color: #FFFDF9;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.polaroid-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.85rem 0.85rem 1.35rem;
+  background: var(--paper);
+  border: 1px solid var(--paper-edge);
+  border-radius: 6px;
+  box-shadow: var(--shadow-paper);
+  transform: rotate(var(--tilt, 0deg));
+  transition: transform 0.3s var(--ease-soft), box-shadow 0.3s var(--ease-soft);
+}
+
+.polaroid-btn:hover {
+  transform: rotate(0deg) translateY(-6px) scale(1.015);
+  box-shadow: var(--shadow-lift);
+  z-index: 2;
+}
+
+.polaroid-frame {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--cream-warm);
+  margin-bottom: 0.7rem;
+}
+
+.polaroid-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.polaroid-lily {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  width: 30px;
+  height: 30px;
+  opacity: 0.82;
+  pointer-events: none;
+}
+
+.polaroid-caption {
+  font-family: var(--font-note);
+  font-size: 1.35rem;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.polaroid-date {
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+  margin-top: 0.2rem;
+}
+
+/* Lightbox Content */
+.lightbox-frame {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: var(--cream-warm);
+  margin-bottom: 1rem;
+}
+
+.lightbox-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lightbox-caption {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  margin-bottom: 0.25rem;
+}
+
+.lightbox-meta {
+  font-size: var(--text-xs);
+  color: var(--lavender-deep);
+  font-weight: 600;
+  margin-bottom: 0.65rem;
+}
+
+.lightbox-story {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  margin-bottom: 1rem;
+}
+
+.lightbox-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+/* ---------- Chapter 6: Open When Envelopes ---------- */
+.envelope-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.envelope-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 168px;
+  padding: 2rem 1.25rem 1.4rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid #DECDB9;
+  background: linear-gradient(160deg, #FFFDF9 0%, #F5ECDF 100%);
+  box-shadow: var(--shadow-paper);
+  text-align: center;
+  overflow: hidden;
+  transition: transform 0.28s var(--ease-soft), box-shadow 0.28s var(--ease-soft), border-color 0.25s ease;
+}
+
+.envelope-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 62px;
+  background: linear-gradient(180deg, rgba(229, 218, 203, 0.55) 0%, rgba(229, 218, 203, 0.08) 100%);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  pointer-events: none;
+  transition: transform 0.35s var(--ease-soft);
+  transform-origin: top center;
+}
+
+.envelope-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--lavender);
+  box-shadow: var(--shadow-lift);
+}
+
+.envelope-card:hover::before {
+  transform: scaleY(0.86);
+}
+
+.envelope-seal {
+  position: relative;
+  z-index: 1;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--lavender-soft);
+  border: 1.5px solid var(--lavender);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 4px 10px rgba(71, 57, 111, 0.14);
+}
+
+.envelope-card[data-accent="peach"] .envelope-seal {
+  background: var(--peach-soft);
+  border-color: var(--peach);
+}
+
+.envelope-card[data-accent="sage"] .envelope-seal {
+  background: var(--sage-soft);
+  border-color: var(--sage);
+}
+
+.envelope-seal svg {
+  width: 30px;
+  height: 30px;
+}
+
+.envelope-prompt {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.envelope-stamp {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--sage-deep);
+  background: var(--sage-soft);
+  border: 1px solid var(--sage);
+  border-radius: var(--radius-pill);
+  padding: 0.16rem 0.52rem;
+}
+
+.letter-modal-body {
+  padding: 0.5rem 0.25rem;
+}
+
+.letter-salutation {
+  font-family: var(--font-note);
+  font-size: 1.65rem;
+  color: var(--lavender-deep);
+  margin-bottom: 0.65rem;
+}
+
+.letter-paragraph {
+  font-size: var(--text-base);
+  color: var(--ink);
+  margin-bottom: 0.9rem;
+}
+
+.letter-signoff {
+  font-family: var(--font-note);
+  font-size: 1.55rem;
+  color: var(--ink);
+  margin-top: 1rem;
+}
+
+/* ---------- Chapter 7: Starry Lily Finale ---------- */
+.finale-wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.finale-lily-hero {
+  width: 108px;
+  height: 108px;
+  margin: 0 auto 0.75rem;
+  filter: drop-shadow(0 0 18px rgba(245, 230, 196, 0.35));
+  animation: lily-bloom 1.2s var(--ease-soft) both;
+}
+
+.finale-letter {
+  position: relative;
+  text-align: left;
+  margin: 1.75rem auto 2rem;
+  padding: 2rem 1.4rem;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 253, 249, 0.96);
+  color: var(--ink);
+  border: 1px solid rgba(245, 230, 196, 0.55);
+  box-shadow: 0 26px 60px -18px rgba(10, 8, 22, 0.55);
+}
+
+.wish-box {
+  margin: 1.5rem auto 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.wish-btn {
+  background: linear-gradient(135deg, #F5E6C4 0%, #E7D5F7 100%);
+  color: var(--twilight-top);
+  border: none;
+  min-height: 50px;
+  padding: 0.75rem 1.65rem;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  box-shadow: 0 12px 30px -10px rgba(245, 230, 196, 0.5);
+  transition: transform 0.25s var(--ease-soft), box-shadow 0.25s var(--ease-soft);
+}
+
+.wish-btn:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 16px 36px -10px rgba(245, 230, 196, 0.65);
+}
+
+.wish-message {
+  font-family: var(--font-note);
+  font-size: 1.4rem;
+  color: var(--gold-soft);
+}
+
+.revisit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.revisit-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  padding: 0.55rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--twilight-ink);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.2s var(--ease-soft);
+}
+
+.revisit-chip:hover {
+  background: rgba(184, 169, 217, 0.24);
+  transform: translateY(-2px);
+}
+
+/* ---------- Responsive Breakpoints ---------- */
+@media (min-width: 640px) {
+  .sides-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .garden-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .envelope-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .revisit-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .finale-letter {
+    padding: 2.5rem 2.25rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .envelope-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .garden-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem;
+  }
+}

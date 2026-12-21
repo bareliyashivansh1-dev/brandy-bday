@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#EDE7F6"/>
+  <circle cx="640" cy="460" r="115" fill="#FFFDF9" fill-opacity="0.5"/>
+  <circle cx="140" cy="140" r="105" fill="#A8C3B0" fill-opacity="0.32"/>
+  <g transform="translate(340, 175) scale(1)">
+    <path d="M60 112V74" stroke="#89A991" stroke-width="3" stroke-linecap="round"/>
+    <path d="M60 56C47 36 33 27 20 34C24 49 38 59 60 56Z" fill="#D8CCEC" stroke="#5B4B8A" stroke-width="1.8"/>
+    <path d="M60 56C73 36 87 27 100 34C96 49 82 59 60 56Z" fill="#D8CCEC" stroke="#5B4B8A" stroke-width="1.8"/>
+    <path d="M60 56C49 36 50 18 60 11C70 18 71 36 60 56Z" fill="#FFFDF9" stroke="#5B4B8A" stroke-width="1.8"/>
+    <path d="M60 56C47 48 31 50 24 60C36 65 50 64 60 56Z" fill="#FFFDF9" stroke="#5B4B8A" stroke-width="1.6"/>
+    <path d="M60 56C73 48 89 50 96 60C84 65 70 64 60 56Z" fill="#FFFDF9" stroke="#5B4B8A" stroke-width="1.6"/>
+    <circle cx="60" cy="54" r="4" fill="#C99D55"/>
+  </g>
+  <text x="400" y="365" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#47396F">Memory Photo 05</text>
+  <text x="400" y="408" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#615A64">Replace in assets/photos/</text>
+</svg>
